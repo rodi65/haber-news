@@ -1,0 +1,6 @@
+{
+  "name": "Commute News Audio Summarizer",
+  "description": "Create a personalized audio summary of provided news articles with customizable personas, transitions, and playlists for your commute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
